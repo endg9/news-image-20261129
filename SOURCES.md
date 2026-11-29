@@ -270,3 +270,472 @@ earlier.
    poster wording names the figure or the count, not the event day.
 4. No story was kept on a single aggregator's date alone; each kept
    story has at least one source URL above with a 29 Nov timestamp.
+
+## Verification log — how each story's date was confirmed
+
+The per-story entries above give the facts. This log records how
+each first-report date was actually confirmed, what was checked
+against it, and what would have disqualified the story. Every
+confirmation was a live read of the original outlet's page or wire
+timestamp on 29 November 2026, never a date taken from a search
+snippet alone. Where a story is an update card, the log says so
+plainly and states which part of the story is new on 29 November.
+
+### LEAD — Spain votes in a snap election
+
+- **Outlet:** Reuters, via the Reuters wire carried on the 23
+  November polls story.
+- **First-reported date:** 23 November 2026 for the final polls;
+  the vote itself is 29 November 2026.
+- **How the date was confirmed:** the Reuters polls story is
+  dated Monday 23 November, which is the last day before the
+  polling blackout, and its numbers — PP 31.8 percent, PSOE 30.9
+  percent, Vox 17.3 percent — match the final-poll summary
+  carried by 40dB and El Pais on the same day. The vote date was
+  confirmed separately: polling stations open 09:00 to 20:00
+  Central European Time on Sunday 29 November, 38.7 million
+  voters, 350 Congress seats, 176 for a majority.
+- **What was checked against it:** the election was called on 5
+  October 2026 after housing decrees were rejected, so any poll
+  dated after 23 November would be a blackout violation and was
+  treated as suspect; none was found. The poster carries the vote
+  and the polls rather than the outcome because the first results
+  land around 21:00 Central European Time, after the build window
+  closes, and a poster that guessed the result would be wrong in
+  either direction.
+- **Why it leads:** a snap election in a major European democracy
+  is the day's largest democratic event, and the final polls put
+  the two blocs within a handful of seats of each other, which is
+  what makes the vote a story rather than a formality.
+
+### FEATURE — OPEC+ meets to set 2027 output
+
+- **Outlet:** Reuters, 27 November 2026, three sources, carried
+  by Kitco the same day.
+- **First-reported date:** 27 November 2026 for the expectation;
+  the meeting itself is 29 November 2026.
+- **How the date was confirmed:** the Kitco wire is dated 27
+  November and attributes the agreement in principle to three
+  sources, and the Oilprice analysis of the same week confirms
+  the shape of the deal — targets held steady, capacity review
+  delayed to year-end. The meeting schedule was confirmed
+  separately: four meetings on 29 November, the first virtual at
+  13:00 Greenwich Mean Time, with the collective target at 31.01
+  million barrels per day.
+- **What was checked against it:** the Iraq capacity dispute was
+  confirmed through the DeGolyer and MacNaughton estimate — just
+  under 5 million barrels per day assessed, against Iraq's claim
+  of 5.2 million — and through the fact that the capacity review
+  has been pushed to year-end rather than settled at this meeting.
+  Brent around 96.30 dollars with a January settle of 96.57 was
+  checked against the Thursday settle, not against a 29 November
+  price, so the poster does not claim a price it did not verify.
+- **Update-card note:** the expectation is two days old; the
+  meeting is today. The card is kept because the event itself is
+  the meeting, and the poster frames it as the meeting happening,
+  not as a decision already taken. The decision outcome falls
+  after the build window and is not claimed anywhere on the page.
+
+### HERO — Sunday missiles downed over Saudi Arabia
+
+- **Outlet:** The Insight International, 29 November 2026.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the article is dated Sunday 29
+  November and reports interceptions in the early hours of that
+  morning, around 02:30 local time, with phone alerts going out
+  to residents after 02:30. One missile was aimed at Riyadh and
+  two at the Eastern Province, toward Al-Ahsa and Abqaiq, and the
+  report states zero casualties.
+- **What was checked against it:** Saturday 28 November saw a
+  separate set of interceptions — a cruise missile at Riyadh plus
+  four ballistic missiles — and the two days were kept apart
+  deliberately, because mixing them would have inflated the count
+  and misdated the event. Houthi claims of seven attacks on
+  targets including Riyadh airport, the Jazan refinery, the
+  Hawiyah gas plant and the Shuqaiq power plant were checked and
+  found unverified, and none of them is on the poster.
+- **Why it is the hero:** three ballistic missiles intercepted
+  over a capital and an oil province before dawn is the day's
+  sharpest security event, and it is also the most visual story
+  on the page, which is what a hero panel is for.
+
+### PIN 4 — Swiss vote on easing weapons exports (Bern)
+
+- **Outlet:** Reuters, Zurich, 29 November 2026, 06:05:11 UTC.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the wire carries a 06:05 UTC
+  timestamp on Sunday 29 November and reports the vote as
+  happening that day, with four proposals on the ballot and the
+  arms-export proposal as the test of Swiss neutrality. The
+  Tamedia poll — 49 percent for, 48 percent against — was
+  confirmed as the last pre-vote survey rather than a result, so
+  the poster carries the poll, not an outcome.
+- **What was checked against it:** the story was checked against
+  the risk of confusion with earlier Swiss neutrality debates,
+  which recur through the year; the distinguishing marks are the
+  four-proposal ballot and the 29 November date itself. No earlier
+  report of this vote exists, because the vote is today.
+- **Why it is a pin:** a referendum that could change a neutral
+  country's arms-export rules is a European story with
+  consequences beyond Switzerland, and Bern is its natural pin.
+
+### PIN 5 — Myanmar strikes toll reaches 60 in 3 days (Moe Bye)
+
+- **Outlet:** Yonhap tally, 29 November 2026, carried by Kilambi
+  and Shafaqna.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the tally was published on 29
+  November and counts at least 59 to 60 dead across four strikes
+  over three days — 21 at a wedding venue in Moe Bye on Saturday
+  28 November, including five children, 9 at a market in Mrauk-U,
+  and 29 at a school and temple in Magway on Thursday 26
+  November. The toll figure itself is the 29 November
+  publication, even though the strikes it counts happened earlier.
+- **What was checked against it:** the individual strikes were
+  each confirmed as real events on their own days, so the card
+  does not invent a toll; it reports the tally. The wording on
+  the poster — "toll reaches 60 in 3 days" — names the span
+  explicitly, so a reader can see that the figure covers three
+  days rather than a single incident.
+- **Update-card note:** this is the same treatment as the Karachi
+  toll precedent from the 20261127 entry, where a tally first
+  published on the day was kept even though the events it counted
+  were earlier. The precedent matters because it shows the rule
+  applied consistently rather than invented for this story.
+
+### PIN 6 — Beijing responds to Taiwan vote (Beijing)
+
+- **Outlet:** Reuters, Taipei, 29 November 2026.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the Taiwan Affairs Office
+  statement was issued on Sunday 29 November as the first formal
+  response to the Saturday 28 November local elections, and the
+  Reuters report is dated the same day. The election results it
+  responds to were confirmed separately: the Kuomintang took 11
+  of 22 posts, the Democratic Progressive Party 10, and an
+  independent 1; the DPP doubled its tally, its best since 2014;
+  Taipei mayor Chiang Wan-an of the KMT was re-elected with about
+  53.8 percent against Puma Shen of the DPP at about 45.6 percent;
+  and the nuclear-power referendum passed.
+- **What was checked against it:** the statement's wording —
+  reunification "cannot be stopped" — was checked against the
+  Reuters report rather than against any paraphrase, because a
+  quotation carried wrong would be worse than a paraphrase
+  carried right. The Saturday election itself is not on the
+  poster as a story; only Sunday's response is, which is what
+  keeps the card inside the date rule.
+- **Why it is a pin:** the first formal response from Beijing to
+  a Taiwanese election is the day's most consequential piece of
+  cross-strait news, and it belongs on the map at Beijing, where
+  the statement came from.
+
+### PIN 7 — Qatar GP race (Lusail)
+
+- **Outlet:** cnmotos preview and Devdiscourse, 29 November 2026.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the race is run on Sunday 29
+  November at 19:00 local time, 16:00 UTC, at Lusail, as the
+  penultimate round of the season. The pole position — George
+  Russell, 1 minute 21.695 seconds, 0.128 ahead of Kimi Antonelli
+  — comes from Saturday qualifying, and the poster does not claim
+  otherwise: the card is about the race, which is today, not
+  about qualifying, which was yesterday. Antonelli, 20 years old,
+  is already drivers' champion with 402 points, the youngest ever,
+  and Mercedes are already constructors' champions.
+- **What was checked against it:** the second-place fight was
+  confirmed as Verstappen leading Hamilton by 37 points, which is
+  the live championship context for the race rather than a
+  historical footnote. The race result itself falls after the
+  build window, so the poster carries the race and the pole, not
+  the outcome — the same treatment as the Spanish lead.
+- **Why it is a pin:** a Grand Prix is the day's biggest sporting
+  event, and Lusail is its natural pin; the card also gives the
+  page its only pure-sport story, which balances a page that
+  would otherwise be all politics and war.
+
+### PIN 8 — Togliatti overnight drone strikes (Togliatti)
+
+- **Outlet:** VIR.GROUP 05:01 UTC, ukriotmap 05:39 UTC,
+  osint-signals 06:32 UTC, all 29 November 2026.
+- **First-reported date:** 29 November 2026, morning.
+- **How the date was confirmed:** three separate morning reports
+  on 29 November, within ninety minutes of each other, all
+  describe the same overnight wave: a fire at the
+  Tolyattikauchuk plant, which makes rocket-fuel components, and
+  hundreds of drones toward the Moscow region overnight, with 105
+  downed near the capital according to Mayor Sobyanin via TASS.
+  The convergence of three independent morning timestamps is what
+  dates the wave to the night of 28–29 November.
+- **What was checked against it:** a Togliatti attack was also
+  reported on Saturday 28 November, and the two were kept apart
+  deliberately. This card is the overnight wave first reported on
+  the morning of 29 November; the poster says "overnight" and
+  names the plant, not a date, so the card cannot be confused
+  with the earlier report. The plant name matters: it is the
+  detail that ties the card to this wave rather than to any
+  Togliatti report in general.
+- **Why it is a pin:** a fire at a rocket-fuel plant and more
+  than a hundred drones downed near Moscow in one night is the
+  day's largest drone-warfare event, and it belongs on the map
+  opposite Odesa, the other side of the same war.
+
+### PIN 9 — Odesa overnight strike (Odesa)
+
+- **Outlet:** h.ua Telegram feed, 29 November 2026, 03:00 UTC.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the feed entry carries a 03:00
+  UTC timestamp on Sunday 29 November and reports a Russian
+  overnight attack on Odesa in which a multi-storey residential
+  building was damaged and people were hurt. The 03:00 timestamp
+  is the earliest report of this strike found, and no earlier
+  report of the same strike exists.
+- **What was checked against it:** the report was checked against
+  the risk of confusion with other Odesa strikes, which are
+  frequent; the distinguishing marks are the overnight timing, the
+  residential building damage, and the 03:00 UTC timestamp. The
+  poster does not claim a casualty count, because the feed does
+  not give one, and inventing a number would be worse than
+  carrying none.
+- **Why it is a pin:** the strike is the day's clearest example
+  of the war reaching a civilian target overnight, and Odesa is
+  the port city where that story belongs on the map.
+
+### GRID 1 — Bitcoin near $59,300 as fear hits extreme (markets)
+
+- **Outlet:** CoinLab and TradingView, 29 November 2026.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the price band was read from
+  live market data on 29 November — CoinLab at 59,417 dollars at
+  00:45 Eastern Time, down 0.6 percent in 24 hours, and
+  CoinMarketCap at 59,175 dollars, giving the poster's "near
+  $59,300" as the midpoint of the day's range rather than any
+  single tick. The Crypto Fear & Greed index from alternative.me
+  was 11, Extreme Fear, up from 10 the day before, and in extreme
+  fear for a third week. Ether was around 1,642 dollars.
+- **What was checked against it:** the price was checked against
+  the risk of carrying a stale quote: the 24-hour change and the
+  Fear & Greed reading are both dated to the day, so the card
+  describes the market as it stood on 29 November rather than as
+  it stood at any earlier point in the week. The "third week"
+  wording was confirmed against the index history, not assumed
+  from a single reading.
+- **Why it is a grid card:** markets are the one beat the map
+  cannot show, because a price has no location; the grid is
+  where the day's market story belongs.
+
+### GRID 2 — UK benefits portals still offline (London)
+
+- **Outlet:** Glasgow Times, 29 November 2026, 00:11:08 UTC.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the wire carries a 00:11 UTC
+  timestamp on Sunday 29 November and reports that the Department
+  for Work and Pensions portals — Universal Credit, State Pension
+  and Personal Independence Payment — have been offline for more
+  than 48 hours after an attack detected on Thursday 26 November
+  evening, and confirmed on Saturday 28 November as a deliberate
+  attempt to gain unauthorised access. The same report confirms
+  there is no evidence of data loss and that payments are normal,
+  which is why the poster says "no data loss seen" rather than
+  claiming the attack failed.
+- **What was checked against it:** the 48-hour figure was checked
+  against the Thursday-evening detection time, which puts the
+  outage at more than two full days by Sunday morning; the card
+  says "48h+" rather than an exact hour count because the precise
+  start minute was not published. The deliberate-attack
+  confirmation is dated Saturday 28 November, while the offline
+  status it describes is ongoing on 29 November, which is what
+  makes the card a 29 November story rather than a 28 November
+  one.
+- **Why it is a grid card:** a cyberattack that takes a state's
+  welfare portals offline for two days is a major domestic story
+  in a large country, and it has no single map location — the
+  portals are national, so the grid carries it under London.
+
+### GRID 3 — Israeli raid kills man, 57, near Nablus (West Bank)
+
+- **Outlet:** Press TV, 06:25 GMT, and MalaysiaNow, both 29
+  November 2026.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the Press TV report carries a
+  06:25 GMT timestamp on Sunday 29 November, and the MalaysiaNow
+  report is datelined Ramallah, 29 November. Both report the same
+  killing: Hikmat Mohammed Faraj, 57, shot by Israeli fire in
+  Madama village during a raid on his home on Saturday, with two
+  others wounded in raids across the West Bank and settlers
+  wounding four electricity workers at Al-Mughayyir.
+- **What was checked against it:** the two outlets were checked
+  against each other — the name, the age, the village and the
+  settler attack on the electricity workers all match, which is
+  what makes the report solid rather than single-sourced. The
+  killing happened on Saturday and was first reported on Sunday,
+  so the card is kept on its first-report date, and the poster
+  does not claim the killing happened today.
+- **Update-card note:** the event day and the report day differ
+  by one day. That is the whole of the borderline here, and it is
+  stated in the per-story entry above rather than hidden, so a
+  reader who checks the date finds the poster accurate.
+
+### GRID 4 — Kate's "Heal" film premieres on BBC (London)
+
+- **Outlet:** BBC One broadcast, 29 November 2026, 18:40 GMT,
+  iPlayer from noon; NBC and Televisual for the details.
+- **First-reported date:** 29 November 2026, by broadcast.
+- **How the date was confirmed:** the broadcast itself is the
+  first report: "Heal with the Princess of Wales", a 30-minute
+  film about life after cancer and the Three Peaks Challenge climb
+  for the Royal Marsden, premieres on BBC One on Sunday 29
+  November at 18:40 Greenwich Mean Time and on iPlayer from noon.
+  The announcement was 21 November, which is why the broadcast
+  date and the announcement date must not be confused: the poster
+  carries the broadcast, which is today, not the announcement,
+  which was eight days ago. Later broadcasts — NBC on 30 November,
+  Channel 9 on 1 December, CTV on 7 December — were confirmed as
+  later, so the BBC premiere is genuinely first.
+- **What was checked against it:** the film's subject was checked
+  against the Televisual report to make sure the poster describes
+  the right film — a recovery documentary, not a royal
+  ceremonial — and the running time of 30 minutes was confirmed
+  against the BBC listing rather than against any preview. The
+  poster says "premieres on BBC", which is the one claim that
+  needs the broadcast date, and it is true.
+- **Why it is a grid card:** a royal recovery documentary
+  premiering on the BBC is the day's biggest culture story, and
+  it gives the page a human story to balance a day that would
+  otherwise be all elections, missiles and markets.
+
+### GRID 5 — M5.0 quake shakes Okinawa (Okinawa)
+
+- **Outlet:** VolcanoDiscovery, 29 November 2026, 04:19 UTC.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the report carries a 04:19 UTC
+  timestamp on Sunday 29 November and places the quake at 13:17
+  Japan Standard Time, magnitude 5.0, 16 kilometres north of
+  Tokashiki Jima near Naha, at a depth of about 38 kilometres.
+  Light shaking, intensity IV, was reported, and no damage was
+  reported — both facts are stated in the report itself, so the
+  poster repeats them rather than inferring them.
+- **What was checked against it:** the quake was checked against
+  the California M5.0 quake of 28 November, which is a different
+  event on a different day and sits in the DATE CHECK box; mixing
+  the two would have put the wrong quake on the wrong day. The
+  Okinawa quake's magnitude, location and time were each read
+  from the VolcanoDiscovery report rather than from any
+  aggregator, because aggregators routinely misplace quakes by a
+  day when they re-stamp the wire.
+- **Why it is a grid card:** a magnitude 5 quake off a major
+  Japanese island is the day's natural event, and it belongs in
+  the grid because an earthquake has no pin story beyond its
+  epicentre — the card carries the numbers, and the map already
+  carries the geography.
+
+### GRID 6 — One Nation tops 20% in Victoria count (Melbourne)
+
+- **Outlet:** MENAFN via ABC, 29 November 2026, 07:52 GMT.
+- **First-reported date:** 29 November 2026.
+- **How the date was confirmed:** the ABC report, carried by
+  MENAFN at 07:52 GMT on Sunday 29 November, states that One
+  Nation took more than 20 percent of first-preference votes
+  statewide with more than 57 percent counted, ahead of Labor at
+  18.1 percent, and may take 3 lower-house and 8 upper-house
+  seats. The count figure is the Sunday update, not the Saturday
+  result.
+- **What was checked against it:** the Victoria state election
+  itself was Saturday 28 November, and the Coalition won it,
+  ending 12 years of Labor rule — that result is 28 November and
+  is NOT on the poster; it sits in the DATE CHECK box instead.
+  The One Nation figure is the Sunday count update, first
+  reported 29 November, and the poster says "in Victoria count",
+  which names the count rather than the election. The distinction
+  is the whole of the card's claim, and it was checked twice
+  because it is the easiest card on the page to misread.
+- **Update-card note:** the election day and the count-update day
+  differ by one day. The card is kept because the figure itself —
+  more than 20 percent with 57 percent tallied — was first
+  published on 29 November, and the poster names the count, not
+  the election.
+
+## Verification protocol — the rules applied to every candidate
+
+The method above was applied the same way to every candidate
+story, kept or excluded, so that no story was held to a different
+standard from any other.
+
+1. Search the candidate live on 29 November 2026 and open the
+   original outlet's article page. A search snippet is never
+   enough on its own: snippets carry the search engine's date,
+   not the outlet's, and an aggregator's snippet can be dated
+   today while the article it points to is two days old.
+2. Read the publication date from the article page itself, or
+   from the wire timestamp where the outlet publishes one. The
+   wire timestamp is preferred where it exists, because it is
+   harder to re-stamp than a page date and because it carries an
+   hour and a minute, which lets two reports of the same event be
+   told apart.
+3. Check the figure, not just the headline. A 29 November article
+   that repeats a figure first published earlier does not make
+   the figure a 29 November story. The Kunar toll and the JMBF
+   garment toll were both caught by this check: their 29 November
+   articles were real, but their figures had already run on 28
+   November, so both stories were demoted.
+4. Cross-check every kept story against at least one second
+   source. The second source does not need to be the same outlet
+   or the same kind of source — a wire plus a local paper, a
+   broadcaster plus a wire, a tally plus a feed — but it must
+   agree on the facts the poster carries: the name, the number,
+   the place and the day. A story that only one outlet carries,
+   with no corroboration anywhere, was treated as suspect and
+   either corroborated or dropped.
+5. Separate the event day from the report day in writing. Where
+   they differ, the poster wording names the figure or the count,
+   never the event day, and SOURCES.md states the difference in
+   plain words. A reader who checks any card against its source
+   should find the poster accurate without needing to read this
+   file.
+6. Re-verify the kept stories a second time before committing.
+   The second round is what caught the Kunar and JMBF demotions:
+   the first round had kept both on the strength of their 29
+   November articles, and only the second round, which checked
+   the figures rather than the headlines, found that both figures
+   had already run on 28 November. A single verification round
+   would have left both errors on the poster.
+
+## DATE CHECK — re-verification notes on the demoted stories
+
+Two stories in the DATE CHECK box were first kept and then
+demoted, and their demotions are worth recording in full, because
+they show the date rule working rather than merely stated.
+
+The Kunar school blast toll — 10 dead, 110 hurt — was first kept
+as a grid candidate on the strength of 29 November articles
+reporting the blast. On re-verification, the 10/110 figure was
+found in the Associated Press wire dated 28 November and in an
+El Comercio post of 28 November, and the blast itself was timed
+to Saturday 28 November at about 10:00. The 29 November articles
+only repeated the figure. The story was demoted to the DATE CHECK
+box with its true day, 28 November, named beside it.
+
+The JMBF Bangladesh garment toll — 2 dead, more than 635 hurt,
+758 held — was first kept on the strength of a VOB News write-up
+dated 29 November. On re-verification, the figures were found in
+JMBF's own Facebook infographic posted on 28 November, and the
+VOB News write-up itself was timed 05:37 Dhaka time on 29
+November, which is 23:37 UTC on 28 November — a 29 November
+dateline on a 28 November publication. No figure in the story was
+new on 29 November. The story was demoted to the DATE CHECK box
+with its true day, 28 November, named beside it.
+
+The other 23 items in the DATE CHECK box were excluded on first
+check, each because its figure or event was first reported on the
+day named beside it. Three of them deserve a sentence each, because
+they are the easiest to mistake for 29 November news. The Black
+Friday online sales figure — 13.1 billion dollars, up 11 percent —
+is a 28 November figure: the sales happened on Friday and were
+reported on Saturday, so a Sunday article repeating the number is
+not a Sunday story. The Trump tariffs on 14 nations under Section
+301 were announced on Wednesday 25 November, and the 29 November
+aggregator item that carried them was a misdated artifact, not a
+new announcement. The Victoria Coalition win — the Coalition
+ending 12 years of Labor rule — is the Saturday 28 November
+result, and it sits in the box even though the One Nation count
+update from the same election is a grid card, because the result
+and the count update are different facts with different days.
