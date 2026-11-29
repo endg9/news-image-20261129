@@ -65,22 +65,25 @@ Research notes with the full verification trail:
 - **Facts used:** four proposals on the ballot; the arms-export one
   is the neutrality test. Tamedia poll: 49% for, 48% against.
 
-## PIN 5 — Myanmar strikes toll reaches 60 in 3 days (Moe Bye)
+## PIN 5 — Hong Kong orders citywide checks after Tuen Mun fire (Hong Kong)
 
-- **First reported:** 29 November 2026 — Yonhap tally.
+- **First reported:** 29 November 2026 — South China Morning Post
+  (Sunday report); HK Businesswire the same day.
 - **URLs:**
-  - https://news.kilambi.com/stories/2026-11-28-myanmar-airstrike-wedding-venue-moe-bye/
-  - https://pakistan.shafaqna.com/EN/343105
-- **Facts used:** at least 59–60 dead in four strikes over three
-  days — 21 at a wedding venue in Moe Bye (Sat 28 Nov, incl.
-  5 children), 9 at a market in Mrauk-U, 29 at a school/temple in
-  Magway (Thu 26 Nov).
-- **Borderline note (update card):** the strikes happened 26–28
-  November; the 60-dead toll is the 29 November tally. The card is
-  kept because the toll figure itself was first published 29
-  November — the same treatment as the 20261127 Karachi toll
-  precedent — and the poster says "toll reaches 60 in 3 days",
-  which names the span.
+  - https://www.instagram.com/p/DgUMCwDDBuy/
+  - https://hkbusinesswire.com/urgent-probe-into-tuen-mun-scaffolding-net-fire/
+- **Facts used:** Hong Kong to launch citywide checks after
+  cigarettes were found at the Tuen Mun fire site. Labour chief
+  Chris Sun said on Sunday the Labour Department would launch a
+  special inspection operation on Monday targeting renovation
+  sites with large scaffolding. Security chief Chris Tang said on
+  Sunday the fire was likely caused by a cigarette butt. The fire
+  broke out Saturday ~14:00 at Raton Industrial Building, Tuen
+  Mun; ~200 people evacuated, no injuries reported.
+- **Borderline note (update card):** the fire itself was Saturday
+  28 November; the NEWS is the Sunday announcement of citywide
+  checks, first reported 29 November. The poster carries the
+  checks, not the fire, and the wording names the checks.
 
 ## PIN 6 — Beijing responds to Taiwan vote (Beijing)
 
@@ -100,6 +103,8 @@ Research notes with the full verification trail:
 - **URLs:**
   - https://www.cnmotos.com/f1/2026-qatar-grand-prix-preview/
   - https://www.devdiscourse.com/article/international/4013516-motor-racing-russell-takes-qatar-pole-ahead-of-frustrated-antonelli?amp
+  - https://www.f1-fansite.com/f1-result/starting-grid-2026-qatar-formula-1-grand-prix/
+  - https://www.quickread.co.za/george-russell-takes-qatar-grand-prix-pole-as-mercedes-lock-out-front-row/
 - **Facts used:** race Sun 29 Nov 19:00 local (16:00 UTC), Lusail,
   penultimate round. George Russell on pole (Sat qualifying,
   1:21.695, +0.128 ahead of Antonelli). Kimi Antonelli, 20, already
@@ -147,21 +152,23 @@ Research notes with the full verification trail:
   State Pension and PIP portals offline; no evidence of data loss;
   payments normal.
 
-## GRID 3 — Israeli raid kills man, 57, near Nablus (West Bank)
+## GRID 3 — Beach Boys co-founder Mike Love dies at 85 (Los Angeles)
 
-- **First reported:** 29 November 2026 — Press TV 06:25 GMT;
-  MalaysiaNow "RAMALLAH, Nov 29".
+- **First reported:** 29 November 2026 — NPR, 00:29 CST / 01:29
+  EST (29 Nov); Stereogum 04:04 UTC; AP obituary carried 29 Nov.
 - **URLs:**
-  - https://www.presstv.co.uk/Detail/2026/11/29/781863/israeli-settlers-shoot-3-palestinians-and-seize-homes-during-raids-across-west-bank
-  - https://malaysianow.net/israeli-troops-kill-palestinian-in-west-bank-raid/
-- **Facts used:** Hikmat Mohammed Faraj, 57, killed by Israeli fire
-  in Madama village during a raid on his home on Saturday; two
-  others wounded in raids across the West Bank; settlers wounded
-  four electricity workers at Al-Mughayyir.
-- **Borderline note (update card):** the killing happened Saturday
-  28 November; it was FIRST REPORTED Sunday 29 November. The card
+  - https://www.wmot.org/2026-11-29/beach-boys-co-founder-mike-love-dies-aged-85
+  - https://stereogum.com/2522380/mike-love-beach-boys-dead-at-85/news/
+  - https://www.wvlt.tv/2026/11/29/beach-boys-co-founder-mike-love-dies-85-reports-say/
+- **Facts used:** Mike Love, Beach Boys co-founder and lead singer
+  of "California Girls" and "Surfin' USA", died Saturday night
+  aged 85, surrounded by family; publicist Katie Altman confirmed;
+  no cause of death given. Born 1941 in Los Angeles; co-founded
+  the group in 1961.
+- **Borderline note (update card):** the death was Saturday night
+  (US time); it was FIRST REPORTED Sunday 29 November. The card
   is kept because the first-report date is 29 November, and the
-  poster does not claim the killing happened today.
+  poster does not claim the death happened today.
 
 ## GRID 4 — Kate's "Heal" film premieres on BBC (London)
 
@@ -216,6 +223,18 @@ earlier.
   infographic posted 28 Nov; the VOB News write-up is dated
   29 Nov 05:37 Dhaka time (28 Nov 23:37 UTC). No figure is new on
   29 Nov. Demoted from a kept story on re-verification.
+- Moe Bye Myanmar strikes toll, 60 dead in 3 days — **28 Nov**.
+  The "more than 60" figure is in the AFP wire published 28 Nov
+  16:02 UTC; the Yonhap tally published 29 Nov says "at least
+  59", not 60. The poster carried the 60 figure, which had
+  already run on 28 Nov. Demoted from a kept story (pin 5) on
+  re-verification in round 3.
+- Madama killing, West Bank — **28 Nov**. WAFA reported the
+  killing on 28 Nov (first reported 28 Nov 20:57 UTC); the AFP
+  wire of 29 Nov 01:42 UTC is a re-report. Palestinian reports
+  also disagree on the name and age (WAFA: Hikmat al-Qutt, 60;
+  Health Ministry/AFP: Hikmat Mohammed Faraj, 57). Demoted from
+  a kept story (grid 3) on re-verification in round 3.
 - Netanyahu–Eisenkot unity offer — **28 Nov**.
 - Black Friday online sales $13.1bn, +11% — **28 Nov**.
 - Iran used Starlink against US forces (Washington Post) — **28 Nov**.
@@ -265,6 +284,10 @@ earlier.
    mirror, aggregator, or newsletter issue date.
 2. A second verification round re-checked the kept stories and
    demoted two (Kunar, JMBF) whose figures already ran on 28 Nov.
+   A third round (independent review, round 3) re-checked them
+   again and demoted two more (Moe Bye toll 60, Madama killing)
+   on the same test; both were replaced with stories first
+   reported 29 November (Hong Kong checks, Mike Love).
 3. Stories whose event happened earlier but whose figure was first
    published 29 Nov are documented above as update cards; the
    poster wording names the figure or the count, not the event day.
@@ -379,29 +402,36 @@ plainly and states which part of the story is new on 29 November.
   country's arms-export rules is a European story with
   consequences beyond Switzerland, and Bern is its natural pin.
 
-### PIN 5 — Myanmar strikes toll reaches 60 in 3 days (Moe Bye)
+### PIN 5 — Hong Kong orders citywide checks after Tuen Mun fire
 
-- **Outlet:** Yonhap tally, 29 November 2026, carried by Kilambi
-  and Shafaqna.
+- **Outlet:** South China Morning Post, 29 November 2026;
+  HK Businesswire the same day.
 - **First-reported date:** 29 November 2026.
-- **How the date was confirmed:** the tally was published on 29
-  November and counts at least 59 to 60 dead across four strikes
-  over three days — 21 at a wedding venue in Moe Bye on Saturday
-  28 November, including five children, 9 at a market in Mrauk-U,
-  and 29 at a school and temple in Magway on Thursday 26
-  November. The toll figure itself is the 29 November
-  publication, even though the strikes it counts happened earlier.
-- **What was checked against it:** the individual strikes were
-  each confirmed as real events on their own days, so the card
-  does not invent a toll; it reports the tally. The wording on
-  the poster — "toll reaches 60 in 3 days" — names the span
-  explicitly, so a reader can see that the figure covers three
-  days rather than a single incident.
-- **Update-card note:** this is the same treatment as the Karachi
-  toll precedent from the 20261127 entry, where a tally first
-  published on the day was kept even though the events it counted
-  were earlier. The precedent matters because it shows the rule
-  applied consistently rather than invented for this story.
+- **How the date was confirmed:** the SCMP report is dated Sunday
+  29 November and quotes labour chief Chris Sun saying on Sunday
+  that the Labour Department would launch a special inspection
+  operation on Monday targeting renovation sites with large
+  scaffolding, and security chief Chris Tang saying on Sunday the
+  fire was likely caused by a cigarette butt. The fire itself —
+  Saturday ~14:00 at Raton Industrial Building, Tuen Mun, about
+  200 people evacuated, no injuries — is the context, not the
+  news: the announcement of citywide checks is the Sunday
+  development, and no report of the checks exists before Sunday.
+- **What was checked against it:** the fire date was kept apart
+  from the announcement date deliberately, because mixing them
+  would have dated the card to Saturday. The poster wording names
+  the checks, not the fire. The checks are the follow-up to the
+  July smoking ban on construction sites that followed the Wang
+  Fuk Court inferno, which is why a single scaffold fire draws a
+  citywide response — and why the story matters beyond Hong Kong.
+- **Update-card note:** the fire is 28 November; the checks
+  announcement is 29 November. The card is kept on its
+  first-report date, and the poster does not claim the fire
+  happened today.
+- **Why it is a pin:** a citywide safety crackdown ordered the
+  day after a fire in a city still living with the Wang Fuk Court
+  inferno is the day's clearest public-safety story, and Hong
+  Kong is its natural pin.
 
 ### PIN 6 — Beijing responds to Taiwan vote (Beijing)
 
@@ -551,29 +581,35 @@ plainly and states which part of the story is new on 29 November.
   in a large country, and it has no single map location — the
   portals are national, so the grid carries it under London.
 
-### GRID 3 — Israeli raid kills man, 57, near Nablus (West Bank)
+### GRID 3 — Beach Boys co-founder Mike Love dies at 85
 
-- **Outlet:** Press TV, 06:25 GMT, and MalaysiaNow, both 29
-  November 2026.
+- **Outlet:** NPR, 29 November 2026, 00:29 CST / 01:29 EST;
+  Stereogum 04:04 UTC; AP obituary carried 29 November.
 - **First-reported date:** 29 November 2026.
-- **How the date was confirmed:** the Press TV report carries a
-  06:25 GMT timestamp on Sunday 29 November, and the MalaysiaNow
-  report is datelined Ramallah, 29 November. Both report the same
-  killing: Hikmat Mohammed Faraj, 57, shot by Israeli fire in
-  Madama village during a raid on his home on Saturday, with two
-  others wounded in raids across the West Bank and settlers
-  wounding four electricity workers at Al-Mughayyir.
-- **What was checked against it:** the two outlets were checked
-  against each other — the name, the age, the village and the
-  settler attack on the electricity workers all match, which is
-  what makes the report solid rather than single-sourced. The
-  killing happened on Saturday and was first reported on Sunday,
-  so the card is kept on its first-report date, and the poster
-  does not claim the killing happened today.
-- **Update-card note:** the event day and the report day differ
+- **How the date was confirmed:** the NPR report is timestamped
+  29 November 00:29 Central Time and states Love died Saturday
+  night aged 85; Stereogum is timestamped 29 November 04:04 UTC
+  with the same facts; the AP obituary, carried by its affiliates
+  on 29 November, quotes publicist Katie Altman confirming the
+  death with no cause given. No 29 November outlet carries the
+  story earlier, and no 28 November article reports the death —
+  the death was Saturday night US time and the first reports are
+  all dated 29 November.
+- **What was checked against it:** the name, the age, the band and
+  the publicist's statement all match across NPR, Stereogum and
+  AP, which is what makes the report solid rather than
+  single-sourced. The death happened on Saturday night and was
+  first reported on Sunday, so the card is kept on its
+  first-report date, and the poster does not claim the death
+  happened today.
+- **Update-card note:** the event night and the report day differ
   by one day. That is the whole of the borderline here, and it is
   stated in the per-story entry above rather than hidden, so a
   reader who checks the date finds the poster accurate.
+- **Why it is a grid card:** the death of a co-founder of one of
+  pop music's defining bands is the day's biggest culture story,
+  and it gives the page a human story to balance a day that would
+  otherwise be all elections, missiles and markets.
 
 ### GRID 4 — Kate's "Heal" film premieres on BBC (London)
 
@@ -701,7 +737,7 @@ standard from any other.
 
 ## DATE CHECK — re-verification notes on the demoted stories
 
-Two stories in the DATE CHECK box were first kept and then
+Four stories in the DATE CHECK box were first kept and then
 demoted, and their demotions are worth recording in full, because
 they show the date rule working rather than merely stated.
 
@@ -724,7 +760,29 @@ dateline on a 28 November publication. No figure in the story was
 new on 29 November. The story was demoted to the DATE CHECK box
 with its true day, 28 November, named beside it.
 
-The other 23 items in the DATE CHECK box were excluded on first
+The Moe Bye toll — 60 dead in three days — was first kept as pin
+5 on the strength of a Yonhap tally dated 29 November. On
+re-verification in round 3, the "more than 60" figure was found
+in the AFP wire published 28 November at 16:02 UTC, and the
+Yonhap tally published 29 November says "at least 59", not 60.
+The poster carried the 60 figure, which had already run on 28
+November. The story was demoted to the DATE CHECK box with its
+true day, 28 November, named beside it, and replaced by the Hong
+Kong citywide-checks announcement.
+
+The Madama killing was first kept as grid 3 on the strength of
+Press TV and MalaysiaNow reports dated 29 November. On
+re-verification in round 3, WAFA was found to have reported the
+killing on 28 November (first reported 28 Nov 20:57 UTC), and
+the AFP wire of 29 November 01:42 UTC is a re-report of the same
+killing. Palestinian reports also disagree on the dead man's name
+and age — WAFA names Hikmat al-Qutt, 60, while the Health
+Ministry, reported by AFP, names Hikmat Mohammed Faraj, 57 —
+which is a second reason the card could not stand. The story was
+demoted to the DATE CHECK box with its true day, 28 November,
+named beside it, and replaced by the Mike Love obituary.
+
+The other 21 items in the DATE CHECK box were excluded on first
 check, each because its figure or event was first reported on the
 day named beside it. Three of them deserve a sentence each, because
 they are the easiest to mistake for 29 November news. The Black

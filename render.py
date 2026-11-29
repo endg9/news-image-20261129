@@ -3,7 +3,7 @@
 
 A one-page newspaper poster built from stories.json plus a Natural
 Earth 110m land GeoJSON file. The page is a navy masthead, a lead
-block on Spain's snap election, an illustrated panel on the Sunday
+block on Spain's snap election, a navy flash panel on the Sunday
 missiles downed over Saudi Arabia, a second feature on the OPEC+
 meeting with three stat boxes and an Iraq quota bar, a full-width
 equirectangular world map with nine numbered pins and a key strip,
@@ -24,16 +24,17 @@ text that does not fit its box raises instead of overflowing.
 Date discipline: every story on the page was first reported on
 29 November 2026. Stories that only look like 29 November news
 live in the DATE CHECK box with the day they really belong to,
-so the poster never passes off yesterday's news as today's. Two
-candidates (the Kunar toll, the JMBF garment toll) were demoted
-to the DATE CHECK box on re-verification because their figures
-already ran on 28 November. The full per-story sourcing and the
+so the poster never passes off yesterday's news as today's. Four
+candidates (the Kunar toll, the JMBF garment toll, the Moe Bye
+toll and the Madama killing) were demoted to the DATE CHECK box
+on re-verification because their figures already ran on
+28 November. The full per-story sourcing and the
 verification method are in SOURCES.md; the research notes are
 ../work/research/29nov-stories.md.
 
 Pictures: there are no news photographs anywhere on the poster.
-The hero panel is drawn from PIL shapes only and labelled as an
-illustration, and the map is drawn from public Natural Earth land
+The hero panel burst is drawn from PIL shapes only and carries
+no caption, and the map is drawn from public Natural Earth land
 geometry, so nothing on the page needs a photo licence.
 
 Fonts: DejaVu Sans, DejaVu Sans Bold and DejaVu Sans Mono Oblique
@@ -144,8 +145,8 @@ LAT_TOP, LAT_BOT = 84.0, -58.0
 # the section titles. Navy2 (36, 56, 84) is the same authority one
 # step lighter, used where navy would be too heavy — the Europe
 # region colour and the map note. Gold (196, 150, 44) marks
-# boundaries only: the rule under the masthead, the top rule of
-# the hero panel, the illustration caption. Gold never fills a
+# boundaries only: the rule under the masthead and the top rule of
+# the hero panel. Gold never fills a
 # shape and never colours text that must be read at length,
 # because its job is to say "this is an edge", not "read this".
 # Red (176, 32, 32) is reserved for attention: the lead kicker,
@@ -214,15 +215,15 @@ INK = {
 # first is the headline: a reader reads the words. The second is
 # the colour: a reader scanning for one region can find it without
 # reading every card, because Europe is always navy, the Middle
-# East is always burnt orange, Asia is always teal, and markets
-# are always green. The colours were chosen to be distinct from
-# each other at a glance, including for readers who do not read
+# East is always burnt orange, Asia is always teal, markets
+# are always green, and the Americas are always steel blue. The
+# colours were chosen to be distinct from each other at a glance, including for readers who do not read
 # the tag text: navy against orange against teal against green is
 # separable by hue alone, which is what a scanning reader relies
-# on. The unused regions — law, tech and sport — are defined here
-# so the table is complete for any future grid card, even though
-# this day's six cards only use europe, middle-east, asia and
-# markets. Defining them costs nothing and prevents a KeyError if
+# on. The regions law, tech and sport are defined here so the
+# table is complete for any future grid card, even though this
+# day's six cards use only europe, middle-east, asia, markets and
+# americas. Defining them costs nothing and prevents a KeyError if
 # a later story is tagged with one of them. The square is drawn at
 # 8 pixels, which is large enough to see as a colour chip and
 # small enough not to steal space from the headline beside it.
@@ -234,6 +235,7 @@ REGION = {
     "middle-east": (176, 96, 32),
     "asia": (0, 122, 110),
     "markets": (24, 104, 52),
+    "americas": (0, 90, 140),
     "law": (150, 40, 60),
     "tech": (90, 60, 160),
     "sport": (70, 70, 70),
@@ -268,7 +270,7 @@ def load_font(name, size):
 # string is right-aligned or checked against a box width.
 #
 # Measuring text instead of guessing it is what makes the layout
-# exact. The masthead date, the tagline, the hero caption, the
+# exact. The masthead date, the tagline, the
 # pin numbers, the quota-bar right label and the footer all depend
 # on knowing how wide a string is in its font before it is drawn:
 # a right-aligned string must start at the right edge minus its
@@ -420,7 +422,6 @@ class Poster:
             "head": load_font("DejaVuSans-Bold.ttf", 41),
             "price": load_font("DejaVuSans-Bold.ttf", 28),
             "heronote": load_font("DejaVuSans.ttf", 11),
-            "herocap": load_font("DejaVuSans-Bold.ttf", 8),
             "sub": load_font("DejaVuSans.ttf", 13),
             "big": load_font("DejaVuSans-Bold.ttf", 22),
             "lab": load_font("DejaVuSans-Bold.ttf", 10),
@@ -495,7 +496,7 @@ class Poster:
     # break after "ELECTION" is a rhetorical pause, and a wrapper
     # might have broken after a different word. The subline is
     # wrapped to 992 pixels at 13-point with 17-point leading and
-    # a cap of 2 lines, starting at y=162; the cap raises if the
+    # a cap of 2 lines, starting at y=174; the cap raises if the
     # subline ever needs a third line, which protects the hero
     # panel below from being overpainted. The lead carries no stat
     # boxes of its own: the numbers that define the election — 38.7
@@ -512,10 +513,10 @@ class Poster:
             d.text((16, 82 + j * 46), line, font=self.f["head"],
                    fill=INK["navy"])
         draw_lines(d, wrap(lead["subline"], self.f["sub"], 992),
-                   16, 162, self.f["sub"], INK["text"], 17, cap=2)
+                   16, 174, self.f["sub"], INK["text"], 17, cap=2)
 
     # Rocket nose cone plus an eight-point burst, big headline,
-    # short note, illustration caption. The band is only 48 pixels
+    # short note. The band is only 48 pixels
     # tall, so it reads as a ticker.
     #
     # The hero panel is a news flash, not a story, and its 48-pixel
@@ -538,10 +539,11 @@ class Poster:
     # (590, 216) in 11-point panelnote — far enough right that it
     # cannot collide with the headline, a spacing that was fixed
     # after a visual review found the note overlapping the headline
-    # in the first render. The caption "ILLUSTRATED PANEL" is set
-    # in 8-point bold gold at the top right, right-aligned by
-    # measurement, small but legible, so the drawn illustration is
-    # never mistaken for a photograph of the event.
+    # in the first render. The band carries no caption: the burst
+    # is plainly a drawn graphic, and nothing on the page claims
+    # it is a photograph of the event — the "ILLUSTRATED PANEL"
+    # label was removed in round 2 after review found it
+    # misleading, because there is no illustration to label.
     def hero_panel(self):
         """Illustrated missile-intercept panel: rocket, burst, headline.
 
@@ -567,9 +569,6 @@ class Poster:
                fill=(255, 255, 255))
         d.text((590, 216), hero["note"], font=self.f["heronote"],
                fill=INK["panelnote"])
-        cap = hero["caption"]
-        d.text((1008 - 16 - text_w(self.f["herocap"], cap), 206), cap,
-               font=self.f["herocap"], fill=INK["gold"])
 
     # Three stat boxes on the left, one quota bar on the right.
     # Green fills the assessed share, red the extra Iraq wants.

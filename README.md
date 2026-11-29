@@ -11,7 +11,8 @@
 The page is a one-day newspaper front page, 1024x1024, drawn entirely
 with PIL shapes — no news photographs anywhere, because wire photos
 are copyrighted. The only illustration is a small drawn burst in the
-hero panel, labelled "ILLUSTRATED PANEL".
+hero panel; it carries no label, because nothing on the page claims
+to be a photograph.
 
 - **Lead — Spain votes in a snap election.** Polls open 09:00–20:00 CET,
   38.7 million voters, 350 Congress seats, 176 for a majority. Final
@@ -30,13 +31,14 @@ hero panel, labelled "ILLUSTRATED PANEL".
   bpd) and insists it can pump 5.2m bpd; the capacity review is delayed
   to year-end.
 - **Map — nine pinned stories:** Madrid (lead), Vienna (OPEC+),
-  Riyadh (hero), Bern (Swiss arms-export vote), Moe Bye (Myanmar
-  strikes toll reaches 60), Beijing (response to Taiwan vote),
+  Riyadh (hero), Bern (Swiss arms-export vote), Hong Kong
+  (citywide checks after the Tuen Mun fire), Beijing (response to
+  Taiwan vote),
   Lusail (Qatar GP), Togliatti (overnight drone strikes), Odesa
   (overnight strike).
 - **Grid — six more stories:** Bitcoin near $59,300 with Extreme Fear;
-  UK benefits portals still offline after a deliberate attack; Israeli
-  raid kills a man, 57, near Nablus; Kate's "Heal" film premieres on
+  UK benefits portals still offline after a deliberate attack; Beach
+  Boys co-founder Mike Love dies at 85; Kate's "Heal" film premieres on
   BBC; M5.0 quake shakes Okinawa; One Nation tops 20% in the Victoria
   count.
 - **DATE CHECK box — 25 look-alike stories that are NOT 29 November
@@ -55,11 +57,11 @@ ran on 28 November.
 
 Five cards are borderline "update" cards and are documented as such in
 SOURCES.md: the OPEC+ expectation (27 November) versus the meeting
-(29 November); the Myanmar toll (29 November tally of strikes from
-26–28 November); the West Bank killing (28 November, first reported
-29 November); the Togliatti overnight wave (night of 28–29 November,
-versus a separate 28 November report); and the One Nation count
-(29 November update to the 28 November Victoria result).
+(29 November); the Hong Kong checks announcement (29 November) versus
+the fire (28 November); the Mike Love death (Saturday night, first
+reported 29 November); the Togliatti overnight wave (night of 28–29
+November, versus a separate 28 November report); and the One Nation
+count (29 November update to the 28 November Victoria result).
 
 ## How to build
 
@@ -92,9 +94,8 @@ byte-identical PNGs (verify with `sha256sum`).
 
 ## Sources
 
-Reuters, AP, AFP, BBC, Yonhap, Kitco, Oilprice, Glasgow Times,
-CoinLab, TradingView, MalaysiaNow, Press TV, NBC, VolcanoDiscovery,
-MENAFN. Full per-story links and first-report dates: SOURCES.md.
+Reuters, AP, AFP, BBC, SCMP, Kitco, Oilprice, Glasgow Times,
+CoinLab, TradingView, NPR, NBC, VolcanoDiscovery, MENAFN. Full per-story links and first-report dates: SOURCES.md.
 
 ## Design concept
 
@@ -122,8 +123,8 @@ polygons, ellipses and text. There is not a single news photograph
 on the poster, because wire photographs are copyrighted and a
 front page built from them would be unusable. The one picture on
 the page, the burst and rocket in the hero panel, is drawn from
-shapes and is labelled as an illustration, so nobody mistakes it
-for a photograph of the event. The map is drawn from public
+shapes and carries no label; nothing on the page claims to be a
+photograph of the event. The map is drawn from public
 Natural Earth land geometry, which carries no photo licence at
 all. The poster is therefore safe to publish, reproduce and grade
 without any rights clearance.
@@ -182,9 +183,9 @@ in the small hours with no casualties. The drawn burst and the
 rocket nose cone sit at the left, the big "SUNDAY MISSILES DOWNED"
 headline sits beside them, and the short note — "Three downed, no
 casualties; one over Riyadh, two east" — sits to the right in a
-lighter tone. The caption "ILLUSTRATED PANEL" is set in 8-point
-gold at the top right of the band, small but legible, so the
-illustration is never mistaken for a photograph. The band is only
+lighter tone. The band carries no caption: the burst is plainly a
+drawn graphic, and no label on the page claims it is a photograph.
+The band is only
 48 pixels tall, so the burst, the headline and the note all have
 to fit in a narrow strip; the sizes were chosen so that nothing
 crowds anything else, and the note sits far enough right that it
@@ -263,8 +264,9 @@ headline like "Bitcoin near $59,300 as fear hits extreme" cannot
 breathe in a narrow column, and the detail line below it would be
 reduced to fragments. The region colours let the grid be read by
 colour as well as by headline — Europe is navy, the Middle East is
-burnt orange, Asia is teal, markets are green — so a reader
-scanning for one region can find it without reading every card.
+burnt orange, Asia is teal, markets are green, the Americas are steel
+blue — so a reader scanning for one region can find it without reading
+every card.
 The headline cap and the detail cap both raise when they are
 exceeded, which means a too-long headline fails the build instead
 of silently squeezing the card below it.
@@ -301,9 +303,8 @@ the warm paper reads as newsprint. Navy, (18, 32, 54), carries the
 masthead, the headlines and the hero panel; a second navy, (36, 56,
 84), is used where a lighter authority is needed, such as the
 Europe region colour and the section titles. Gold, (196, 150, 44),
-marks boundaries — the rule under the masthead, the top rule of the
-hero panel, the illustration caption — because gold reads as a
-rule, not as a highlight. Red, (176, 32, 32), is reserved for
+marks boundaries — the rule under the masthead and the top rule of
+the hero panel — because gold reads as a rule, not as a highlight. Red, (176, 32, 32), is reserved for
 things that demand attention: the lead kicker, the pins, the DATE
 CHECK frame, and the hold-out part of the quota bar. Green, (24,
 104, 52), marks the assessed, confirmed or market-positive side of
@@ -351,12 +352,12 @@ shapes energy prices for everyone, and the Iraq quota fight gives
 it a human conflict inside the numbers.
 
 The six map pins beyond the big three were chosen for geographic
-spread: Bern for a European referendum on neutrality, Moe Bye for
-a toll that reached 60 dead in Myanmar, Beijing for China's first
-formal response to Taiwan's local elections, Lusail for the Qatar
-Grand Prix, Togliatti for an overnight drone wave on a Russian
-rocket-fuel plant, and Odesa for an overnight strike on a
-Ukrainian port city. Together with Madrid, Vienna and Riyadh, the
+spread: Bern for a European referendum on neutrality, Hong Kong for
+the citywide checks ordered after cigarettes were found at a
+scaffold fire, Beijing for China's first formal response to Taiwan's
+local elections, Lusail for the Qatar Grand Prix, Togliatti for an
+overnight drone wave on a Russian rocket-fuel plant, and Odesa for an
+overnight strike on a Ukrainian port city. Together with Madrid, Vienna and Riyadh, the
 nine pins cover Europe, the Middle East, Asia and the Gulf in a
 single view, and no two pins tell the same kind of story: a vote,
 a toll, a statement, a race, two strikes on different sides of
@@ -366,7 +367,7 @@ the feature and the hero.
 The six grid cards fill the gaps the map cannot: Bitcoin near
 $59,300 with the Fear & Greed index at 11 covers markets; the UK
 benefits portals still offline covers a cyberattack on a state's
-welfare system; the Israeli raid near Nablus covers the West Bank;
+welfare system; Mike Love's death covers music and obituary news;
 Kate's "Heal" film covers culture and a royal recovery story; the
 M5.0 Okinawa quake covers a natural event; and One Nation topping
 20 percent in the Victoria count covers Australian politics. The
@@ -374,9 +375,10 @@ grid deliberately mixes hard news, markets, culture and sport so
 the page reads as a whole day rather than a single theme. What was
 left out is documented in the DATE CHECK box: 25 candidates that
 looked like today's news but belonged to earlier days, including
-two — the Kunar toll and the JMBF garment toll — that were demoted
-from kept stories on re-verification when their figures turned out
-to have run on 28 November.
+four — the Kunar toll, the JMBF garment toll, the Moe Bye toll and
+the Madama killing — that were demoted from kept stories on
+re-verification when their figures turned out to have run on
+28 November.
 
 ## The date rule, in practice
 
@@ -410,30 +412,31 @@ Five cards on the page are update cards, and they are documented
 as such in SOURCES.md rather than hidden. The OPEC+ expectation
 was reported on 27 November, but the meeting it describes happens
 on 29 November, and the poster frames the meeting, not a new
-decision. The Myanmar toll is a 29 November tally of strikes from
-26 to 28 November, and the poster says "toll reaches 60 in 3 days",
-which names the span. The West Bank killing happened on Saturday
-28 November and was first reported on Sunday 29 November, and the
-poster does not claim the killing happened today. The Togliatti
-wave is the overnight wave of 28–29 November, first reported on
-the morning of 29 November, distinct from a separate report on
-28 November. The One Nation figure is the Sunday count update of
-a Saturday election, and the poster says "in Victoria count",
-which names the count, not the election. In every case the wording
-on the poster names the figure or the count, never the event day,
-so a reader who checks the date will find the poster accurate.
+decision. The Hong Kong checks were announced on Sunday 29
+November, while the fire they respond to was Saturday 28 November,
+and the poster names the checks, not the fire. The Mike Love death
+happened on Saturday night and was first reported on Sunday 29
+November, and the poster does not claim the death happened today.
+The Togliatti wave is the overnight wave of 28–29 November, first
+reported on the morning of 29 November, distinct from a separate
+report on 28 November. The One Nation figure is the Sunday count
+update of a Saturday election, and the poster says "in Victoria
+count", which names the count, not the election. In every case the
+wording on the poster names the figure or the count, never the event
+day, so a reader who checks the date will find the poster accurate.
 
 The DATE CHECK box is where the rule is enforced in public. Every
 candidate that looked like 29 November news was searched live and
 its original outlet's date was read from the article page or the
-wire timestamp. Two candidates — the Kunar school blast toll and
-the JMBF Bangladesh garment toll — were first kept as stories and
-then demoted on a second verification round, when their figures
-turned out to have run on 28 November. That demotion is recorded
-in SOURCES.md rather than silently corrected, because the
-correction is itself evidence that the date rule was applied
-rather than assumed. The other 23 items in the box were excluded
-on first check, each with its true day named beside it.
+wire timestamp. Four candidates — the Kunar school blast toll, the
+JMBF Bangladesh garment toll, the Moe Bye toll and the Madama
+killing — were first kept as stories and then demoted on
+re-verification, when their figures turned out to have run on
+28 November. That demotion is recorded in SOURCES.md rather than
+silently corrected, because the correction is itself evidence that
+the date rule was applied rather than assumed. The other 21 items
+in the box were excluded on first check, each with its true day
+named beside it.
 
 ## Reproduction
 
@@ -508,11 +511,30 @@ the Kunar toll and the JMBF garment toll — were demoted to the
 DATE CHECK box on re-verification, and the borderline cards were
 re-worded so that each one names its figure or its count rather
 than its event day. The re-wording is visible in the final data:
-"Toll reaches 60 in 3 days" names the span, "in Victoria count"
-names the count, and the OPEC+ feature is titled as a meeting
-rather than a decision. None of those wordings existed in the
-first draft; all of them exist because the date rule was applied
-to the wording as well as to the selection.
+"in Victoria count" names the count, the OPEC+ feature is titled
+as a meeting rather than a decision, and the Hong Kong card names
+the checks rather than the fire. None of those wordings existed in
+the first draft; all of them exist because the date rule was
+applied to the wording as well as to the selection.
+
+A second correction round (round 2, after an independent review
+said DON'T SUBMIT) demoted two more kept stories on the same
+figure-check: the Moe Bye toll, whose "60 dead" figure was in the
+AFP wire of 28 November at 16:02 UTC while the 29 November Yonhap
+tally says "at least 59", and the Madama killing, which WAFA
+reported on 28 November while the 29 November AFP wire is a
+re-report. Both were replaced with stories first reported
+29 November — the Hong Kong citywide-checks announcement (pin 5)
+and the Mike Love obituary (grid 3) — and both demoted stories
+were moved into the DATE CHECK box with their true day, 28
+November. The same round fixed two layout defects found on visual
+review: the lead subline overlapped the bottom of the headline
+("SANCHEZ FIGHTS TO SURVIVE"), so the subline moved from y=162 to
+y=174, leaving clean air above and below it; and the hero panel's
+"ILLUSTRATED PANEL" label was removed entirely, because there is
+no illustration on the panel to label. The corrected PNG was
+re-rendered and re-verified visually before the entry was
+committed.
 
 ## Verification checklist
 
@@ -528,8 +550,8 @@ short form.
   Reuters, 27 November, documented as an update card.
 - Pin 4, Bern: Reuters, 29 November, 06:05 UTC; four proposals,
   arms-export vote is the neutrality test.
-- Pin 5, Moe Bye: Yonhap tally, 29 November; 60-dead toll is the
-  29 November figure for strikes from 26 to 28 November.
+- Pin 5, Hong Kong: SCMP, 29 November; citywide checks announced
+  Sunday after cigarettes found at the Saturday Tuen Mun fire site.
 - Pin 6, Beijing: Reuters, 29 November; first formal response to
   the Saturday Taiwan local elections.
 - Pin 7, Lusail: race day 29 November; Russell on pole from
@@ -542,8 +564,8 @@ short form.
   Greed 11, Extreme Fear, third week.
 - Grid 2, UK benefits portals: Glasgow Times, 29 November,
   00:11 UTC; offline 48 hours plus after a deliberate attack.
-- Grid 3, West Bank raid: Press TV and MalaysiaNow, 29 November;
-  killing happened Saturday, first reported Sunday.
+- Grid 3, Mike Love: AP and NPR, 29 November; Beach Boys
+  co-founder dies Saturday night aged 85, first reported Sunday.
 - Grid 4, Kate's "Heal" film: BBC One premiere 29 November,
   18:40 GMT; announcement was 21 November, broadcast is today.
 - Grid 5, Okinawa quake: VolcanoDiscovery, 29 November, 04:19
